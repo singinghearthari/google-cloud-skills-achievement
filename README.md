@@ -1,4 +1,4 @@
-[![Hariharan J — Google Cloud and AI portfolio, 2026](assets/diamond.svg)](https://www.skills.google/public_profiles/d82d658c-f51f-44d1-bb01-a5c92e33261b)
+[![Hariharan J — Google Cloud and AI portfolio, 2026](diamond.svg)](https://www.skills.google/public_profiles/d82d658c-f51f-44d1-bb01-a5c92e33261b)
 
 <p align="center">
   <a href="https://www.skills.google/public_profiles/d82d658c-f51f-44d1-bb01-a5c92e33261b"><strong>View my Google Skills profile ↗</strong></a> &nbsp; · &nbsp;
